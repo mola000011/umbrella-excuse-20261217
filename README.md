@@ -1,8 +1,8 @@
 # The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain
 
-[![make.fun competition](https://make.fun/api/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/badge)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![make.fun rank](https://make.fun/api/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/rank-badge)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
-[![make.fun reward](https://make.fun/api/competitions/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/reward-badge)](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/mola000011/umbrella-excuse-20261217/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/mola000011/umbrella-excuse-20261217/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 
 One-line entry for the [make.fun competition](https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68): the funniest one-line excuse an umbrella would give for vanishing in the rain.
 
